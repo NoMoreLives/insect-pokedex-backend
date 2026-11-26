@@ -1,0 +1,192 @@
+[
+  {
+    "dex_number": 1,
+    "label": "monarch-butterfly",
+    "common_name": "Monarch Butterfly",
+    "scientific_name": "Danaus plexippus",
+    "order": "Lepidoptera",
+    "family": "Nymphalidae",
+    "description": "A long-distance traveller in blazing orange. Its bright wings warn predators that it tastes terrible.",
+    "habitat": "Meadows, gardens and roadsides where milkweed grows",
+    "diet": "Milkweed leaves as a caterpillar, flower nectar as an adult",
+    "size_measure": "wingspan",
+    "size_min_mm": 89,
+    "size_max_mm": 102,
+    "rarity": "uncommon",
+    "fun_facts": [
+      "Some monarchs migrate thousands of kilometres to spend the winter in Mexico.",
+      "Caterpillars store toxins from milkweed, which protect them even after they become butterflies."
+    ]
+  },
+  {
+    "dex_number": 2,
+    "label": "stag-beetle",
+    "common_name": "Stag Beetle",
+    "scientific_name": "Lucanus cervus",
+    "order": "Coleoptera",
+    "family": "Lucanidae",
+    "description": "An armoured wrestler. Males lock their antler-like jaws and try to throw rivals off the branch.",
+    "habitat": "Woodland edges, parks and gardens with rotting wood",
+    "diet": "Decaying wood as a larva, tree sap and soft fruit as an adult",
+    "size_measure": "body length",
+    "size_min_mm": 25,
+    "size_max_mm": 75,
+    "rarity": "rare",
+    "fun_facts": [
+      "Larvae can spend several years feeding in rotting wood before they become adults.",
+      "Despite their size, the male's jaws are too weak to give much of a pinch."
+    ]
+  },
+  {
+    "dex_number": 3,
+    "label": "emperor-dragonfly",
+    "common_name": "Emperor Dragonfly",
+    "scientific_name": "Anax imperator",
+    "order": "Odonata",
+    "family": "Aeshnidae",
+    "description": "Ruler of the pond. It patrols its territory tirelessly and often eats its catch without landing.",
+    "habitat": "Well-vegetated ponds, lakes and slow canals",
+    "diet": "Flying insects, including butterflies and other dragonflies",
+    "size_measure": "body length",
+    "size_min_mm": 66,
+    "size_max_mm": 84,
+    "rarity": "uncommon",
+    "fun_facts": [
+      "Its two pairs of wings can move independently, so it can hover and change direction quickly.",
+      "Its underwater young hunt with a hinged jaw that shoots forward to grab prey."
+    ]
+  },
+  {
+    "dex_number": 4,
+    "label": "seven-spot-ladybug",
+    "common_name": "Seven-spot Ladybug",
+    "scientific_name": "Coccinella septempunctata",
+    "order": "Coleoptera",
+    "family": "Coccinellidae",
+    "description": "A gardener's best friend. Behind the cheerful spots is a relentless aphid hunter.",
+    "habitat": "Gardens, fields and hedgerows",
+    "diet": "Mainly aphids",
+    "size_measure": "body length",
+    "size_min_mm": 5,
+    "size_max_mm": 8,
+    "rarity": "common",
+    "fun_facts": [
+      "It can release bitter yellow fluid from its leg joints when threatened.",
+      "One ladybug may eat thousands of aphids in its lifetime."
+    ]
+  },
+  {
+    "dex_number": 5,
+    "label": "meadow-grasshopper",
+    "common_name": "Meadow Grasshopper",
+    "scientific_name": "Pseudochorthippus parallelus",
+    "order": "Orthoptera",
+    "family": "Acrididae",
+    "description": "A summer musician with spring-loaded legs. It sings by rubbing its hind legs against its wings.",
+    "habitat": "Moist meadows and tall grassland",
+    "diet": "Grasses",
+    "size_measure": "body length",
+    "size_min_mm": 10,
+    "size_max_mm": 23,
+    "rarity": "common",
+    "fun_facts": [
+      "Most adults have short wings and cannot fly.",
+      "Grasshoppers hear with organs on their abdomen."
+    ]
+  },
+  {
+    "dex_number": 6,
+    "label": "western-honey-bee",
+    "common_name": "Western Honey Bee",
+    "scientific_name": "Apis mellifera",
+    "order": "Hymenoptera",
+    "family": "Apidae",
+    "description": "A tireless team player. Every worker has a job to do, and the hive runs like a tiny city.",
+    "habitat": "Flower-rich places, nesting in hives and tree hollows",
+    "diet": "Nectar, pollen and honey",
+    "size_measure": "body length",
+    "size_min_mm": 10,
+    "size_max_mm": 20,
+    "rarity": "common",
+    "fun_facts": [
+      "Workers perform a waggle dance to tell nestmates where food is.",
+      "A colony can contain tens of thousands of bees."
+    ]
+  },
+  {
+    "dex_number": 7,
+    "label": "european-mantis",
+    "common_name": "European Mantis",
+    "scientific_name": "Mantis religiosa",
+    "order": "Mantodea",
+    "family": "Mantidae",
+    "description": "A patient ambusher. It waits perfectly still, then snatches prey with its spiked front legs.",
+    "habitat": "Sunny grassland and scrub",
+    "diet": "Other insects",
+    "size_measure": "body length",
+    "size_min_mm": 50,
+    "size_max_mm": 90,
+    "rarity": "uncommon",
+    "fun_facts": [
+      "A mantis can turn its head unusually far to look around.",
+      "Mantises see in three dimensions, which helps them judge a strike."
+    ]
+  },
+  {
+    "dex_number": 8,
+    "label": "common-glow-worm",
+    "common_name": "Common Glow-worm",
+    "scientific_name": "Lampyris noctiluca",
+    "order": "Coleoptera",
+    "family": "Lampyridae",
+    "description": "A living lantern. On summer nights the wingless female glows green to call a mate.",
+    "habitat": "Grassland, hedgerows and woodland edges",
+    "diet": "Slugs and snails as a larva; adults eat little or nothing",
+    "size_measure": "body length",
+    "size_min_mm": 15,
+    "size_max_mm": 25,
+    "rarity": "rare",
+    "fun_facts": [
+      "It is a beetle, not a worm.",
+      "Its light comes from a chemical reaction that gives off very little heat."
+    ]
+  },
+  {
+    "dex_number": 9,
+    "label": "luna-moth",
+    "common_name": "Luna Moth",
+    "scientific_name": "Actias luna",
+    "order": "Lepidoptera",
+    "family": "Saturniidae",
+    "description": "A pale green ghost of the forest with long, sweeping tails.",
+    "habitat": "Deciduous woodland in North America",
+    "diet": "Tree leaves as a caterpillar; adults do not eat",
+    "size_measure": "wingspan",
+    "size_min_mm": 75,
+    "size_max_mm": 105,
+    "rarity": "rare",
+    "fun_facts": [
+      "Adults live for only about a week.",
+      "Its spinning tails help confuse the echolocation of hunting bats."
+    ]
+  },
+  {
+    "dex_number": 10,
+    "label": "european-hornet",
+    "common_name": "European Hornet",
+    "scientific_name": "Vespa crabro",
+    "order": "Hymenoptera",
+    "family": "Vespidae",
+    "description": "A heavyweight guardian. It looks fearsome, but is usually calm away from its nest.",
+    "habitat": "Woodland and parks, nesting in hollow trees",
+    "diet": "Other insects for the larvae, tree sap and fruit for adults",
+    "size_measure": "body length",
+    "size_min_mm": 18,
+    "size_max_mm": 35,
+    "rarity": "uncommon",
+    "fun_facts": [
+      "Its paper nest is made from chewed wood fibres.",
+      "Unlike most wasps, it often hunts at night."
+    ]
+  }
+]

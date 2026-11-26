@@ -1,0 +1,16 @@
+.DS_Store
+
+# Settings and secrets. The .env.example files are kept.
+.env
+.env.*
+!.env.example
+
+# Installed or generated
+node_modules/
+vendor/
+.venv/
+dist/
+__pycache__/
+.pytest_cache/
+*.sqlite*
+.phpunit.result.cache
